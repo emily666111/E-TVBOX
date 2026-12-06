@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://emily666111.github.io/E-TVBOX/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://emily666111.github.io/E-TVBOX/desktop.jpg</image:loc>
+      <image:title>fTVBOXapp 未來電視盒智慧主桌面 Ver 8.90g Pro</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://emily666111.github.io/E-TVBOX/help.jpg</image:loc>
+      <image:title>fTVBOXapp 系統操作方法短按與長按全功能圖解</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://emily666111.github.io/E-TVBOX/livetv.jpg</image:loc>
+      <image:title>TVBOX Launcher Pro 一鍵直播頻道牆 400+ 官方頻道</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://emily666111.github.io/E-TVBOX/settings.jpg</image:loc>
+      <image:title>TVBOX Launcher Pro 進階隱藏設定選單與一鍵設成首頁</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://emily666111.github.io/E-TVBOX/qrcode.jpg</image:loc>
+      <image:title>fTVBOXapp 內建 QR Code 掃碼下載與更新系統</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://emily666111.github.io/E-TVBOX/help2.png</image:loc>
+      <image:title>安卓電視盒播放方法與九宮格記憶選台圖解</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://emily666111.github.io/E-TVBOX/Help6_TVBOX.png</image:loc>
+      <image:title>推薦安卓電視盒硬體規格 X96 與全志 H618 H728</image:title>
+    </image:image>
+  </url>
+</urlset>
